@@ -1,4 +1,4 @@
-These rules under certain circumstances can be counterproductive so they musn't be followed every time.<br>
+These rules under certain circumstances can be counterproductive so they musn't be followed every time.
 Despite this, try to follow them as much as you can to make the code uniform.
 
 ### General
