@@ -4,7 +4,7 @@ Despite this, try to follow them as much as you can to make the code uniform.
 ### General
 - Print the message `className.methodName : not implemented` in unimplemented methods
 - Print the message `className.methodName : message` every time you use Log class
-- Put curly brackets (`{` and `}`) in while/if/for also if there's one operation (source of nasty errors)
+- Put curly brackets (`{` and `}`) in while/if/for also if there's one operation
 
 ### Variable naming
 - Globals: g_*
