@@ -1,1 +1,2 @@
-Welcome to the GamestopApp wiki!
+### For developers
+- [Coding Style](https://github.com/Brankale/GameWishlist/wiki/Coding-style)
