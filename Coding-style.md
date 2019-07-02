@@ -1,8 +1,6 @@
 This rules under certain circumstances can be counterproductive so they musn't be followed every time.<br>
 Despite this, try to follow them as much as you can to make the code uniform.
 
-***
-
 ### General
 - Print the message `className.methodName : not implemented` in unimplemented methods
 - Print the message `className.methodName : message` every time you use Log class
