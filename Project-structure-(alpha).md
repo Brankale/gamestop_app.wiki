@@ -1,14 +1,14 @@
-## Packages
+
+# 1. Project guidelines
+
+## 1.1 Project structure
+
+### 1.1.1 Packages
 - `data_types`: contains specific data types of the app
 - `activities`: contains the activities of the app
 - `adapters`: contains the adapters of the app
 - `services`: contains the background services of the app
 - `utils`: contains all the classes that don't have their own package
-# 1. Project guidelines
-
-## 1.1 Project structure
-
-New projects should follow the Android Gradle project structure that is defined on the [Android Gradle plugin user guide](http://tools.android.com/tech-docs/new-build-system/user-guide#TOC-Project-Structure). The [ribot Boilerplate](https://github.com/ribot/android-boilerplate) project is a good reference to start from.
 
 ## 1.2 File naming
 
