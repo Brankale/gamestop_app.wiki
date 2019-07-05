@@ -87,7 +87,7 @@ Resource files in the values folder should be __plural__, e.g. `strings.xml`, `s
 
 # 2 Code guidelines
 
-## 2.1 Java language rules
+## 2.1 Exceptions
 
 ### 2.1.1 Don't ignore exceptions
 
