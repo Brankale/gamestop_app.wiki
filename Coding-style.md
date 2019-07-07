@@ -6,10 +6,12 @@ Despite this, try to follow them as much as you can to make the code uniform.
 - Print the message `className.methodName : message` every time you use Log class
 - Put curly brackets (`{` and `}`) in while/if/for also if there's one operation
 
-### Variable naming
-- Globals: g_*
-- Class members: m_*
-- Statics: s_*
+### Variable naming: Hungarian notation + UpperCamelCase
+- Globals: g*
+- Class members: m*
+- Statics: s*
+
+example: String mThisIsAnExample = new String();
 
 ### Example of code
 ![code-style](https://user-images.githubusercontent.com/45881310/60490763-7c46d880-9ca7-11e9-9cde-a3028fd42dd1.png)
