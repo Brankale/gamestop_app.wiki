@@ -2,8 +2,7 @@ These rules under certain circumstances can be counterproductive so they musn't 
 Despite this, try to follow them as much as you can to make the code uniform.
 
 ### General
-- Print the message `className.methodName : not implemented` in unimplemented methods
-- Print the message `className.methodName : message` every time you use Log class
+- Print the message `not implemented` in unimplemented methods
 - Put curly brackets (`{` and `}`) in while/if/for also if there's one operation
 
 ### Variable naming: Hungarian notation + UpperCamelCase
